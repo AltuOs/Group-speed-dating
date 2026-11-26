@@ -11,15 +11,22 @@ Isabella Enriquez</a>
 1. `git clone` este repositorio.
 2. `cd` en la carpeta local.
 3. `pip3 install -r requirements.txt` --> esto descargará todos los módulos requeridos; si estás usando Python 3 >= 3.4 descargado desde python.org, ya deberías tener pip.
-4. Inicia sesión en el [https://discord.com/developers/home](Portal de Desarrolladores de Discord), ir a "Mis aplicaciones" y crea una "Nueva aplicación".
-5. Crea un bot en la pestaña Bot, añade la imagen del bot proporcionada (`logo.jpeg`) y copia el token.
+4. Inicia sesión en el [Portal de Desarrolladores de Discord](https://discord.com/developers/home), ir a "Mis aplicaciones" y crea una "Nueva aplicación".
+5. Crea un bot en la pestaña Bot, añade la imagen del bot proporcionada (`logo.jpeg`) y copia el token que se generará en "Bot" sección Token.
 6. Crea un archivo ``.env`` en tu carpeta local; escribe `DISCORD_TOKEN='token'`, donde token es tu token personalizado del bot del paso 5, y `GUILD='guild'`, donde guild es el nombre del servidor en el que deseas ejecutar el bot.
 7. Ve a la pestaña OAuth2 en el Portal y, en el Generador de URL, establece `bot` como scope.
 8. En los permisos del bot, establece los permisos apropiados.
-9. Copia el enlace bajo el generador de URL y pégalo en el navegador, luego sigue los pasos para agregar el bot a tu servidor deseado.
-10. Modifica el decorador `@commands.has_role` antes de cada comando para que tenga el nombre del rol que puede usar el bot (o elimínalo por completo si deseas permitir que cualquiera lo use).
-11. Si lo deseas, puedes modificar el estado del bot en la función `on_ready`.
-12. Para ejecutar el bot, simplemente ejecuta `python3 bot.py` mientras estás en la carpeta.
+9. En la pestaña Bot, en la sección "Privileged Gateway Intents". Activa los tres interruptores disponibles:
+- Presence Intent
+- Server Members Intent
+- Message Content Intent
+
+Verificación: Los tres interruptores aparecen encendidos y guarda los cambios.
+
+10. Copia el enlace bajo el generador de URL y pégalo en el navegador, luego sigue los pasos para agregar el bot a tu servidor deseado.
+11. Modifica el decorador `@commands.has_role` antes de cada comando para que tenga el nombre del rol que puede usar el bot (o elimínalo por completo si deseas permitir que cualquiera lo use).
+12. Si lo deseas, puedes modificar el estado del bot en la función `on_ready`.
+13. Para ejecutar el bot, simplemente ejecuta `python3 bot.py` mientras estás en la carpeta.
 ## Comandos
 - ``!add <USER ID>`` - agrega un miembro del servidor a la lista de participantes si hay un juego de citas rápidas en curso
 - ``!begin <CHANNEL ID>`` - inicia un juego de citas rápidas, dado el ID del canal de voz donde están los participantes iniciales (nota: debe haber 4 o más usuarios para poder jugar); se te pedirá el número de rondas (si las hay), tamaño del grupo y la duración de cada ronda (si la hay)

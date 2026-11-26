@@ -11,8 +11,8 @@ Isabella Enriquez</a>
 1. `git clone` este repositorio.
 2. `cd` en la carpeta local.
 3. `pip3 install -r requirements.txt` --> esto descargará todos los módulos requeridos; si estás usando Python 3 >= 3.4 descargado desde python.org, ya deberías tener pip.
-4. Inicia sesión en el Portal de Desarrolladores de Discord y crea una aplicación.
-5. Crea un bot en la pestaña Bot, añade la imagen del bot proporcionada (`logo.jpeg`) y copia el token. 
+4. Inicia sesión en el [https://discord.com/developers/home](Portal de Desarrolladores de Discord), ir a "Mis aplicaciones" y crea una "Nueva aplicación".
+5. Crea un bot en la pestaña Bot, añade la imagen del bot proporcionada (`logo.jpeg`) y copia el token.
 6. Crea un archivo ``.env`` en tu carpeta local; escribe `DISCORD_TOKEN='token'`, donde token es tu token personalizado del bot del paso 5, y `GUILD='guild'`, donde guild es el nombre del servidor en el que deseas ejecutar el bot.
 7. Ve a la pestaña OAuth2 en el Portal y, en el Generador de URL, establece `bot` como scope.
 8. En los permisos del bot, establece los permisos apropiados.
